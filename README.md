@@ -1,4 +1,4 @@
-邮箱：whrinai@outlook.com
+邮箱：1130157066@qq.com
 
 个人博客：https://blog.g-rinai.cn
 
